@@ -1,5 +1,8 @@
 Documentation
-* [Home][home]
+* [Home][[Home]]
+* [Quick Start][[Quickstart]]
+* [Patrols]
+* 
 <!-- * [Backend][backend]
 * [Frontend][frontend] -->
 
