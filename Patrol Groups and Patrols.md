@@ -37,3 +37,6 @@ with patrol_group(GROUP_NAME) as patrol:
         return True # This return value is stored in the database
     ...
 ```
+
+>❗IMPORTANT\
+> Note that each data test method (i.e. `DATA_TEST_NAME`) should have only one parameter `patrol_id`. This parameter will be useful when defining parameters for your data tests in the [[Parameters]].
