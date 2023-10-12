@@ -6,7 +6,7 @@ Documentation
     * [[Parameters]]
 * [[Backend]]
     * [[Endpoints]]
-    * [Database Models](Models)
+    * [[Database Models]]
 * [[Frontend]]
     * [Dashboard (/)](Dashboard)
     * [Patrol Page (/run/:run_id)](Patrol_Page)
