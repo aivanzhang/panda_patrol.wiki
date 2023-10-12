@@ -8,4 +8,4 @@ Panda Patorl creates dashboards, alerting, and silencing around your existing da
 
 **Note** that Panda Patrol does not currently orchestrate your data tests. At the moment it is meant to be dropped into your existing data tests within your orchestrated data pipelines. It is then executed as part of your data pipeline. Orchestration may be added in the future depending on demand but there are many great orchestration tools out there already.
 
-![panda-patrol](https://github.com/aivanzhang/panda_patrol/blob/main/panda-patrol.png)
+![panda-patrol](panda-patrol.png)
