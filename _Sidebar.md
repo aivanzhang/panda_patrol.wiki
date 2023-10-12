@@ -1,0 +1,8 @@
+Documentation
+* [Home][home]
+<!-- * [Backend][backend]
+* [Frontend][frontend] -->
+
+[home]: https://github.com/SuperiorityComplex/data_checks/wiki
+<!-- [backend]: https://github.com/SuperiorityComplex/data_checks/wiki
+[frontend]: https://github.com/SuperiorityComplex/data_checks/wiki -->
