@@ -1,0 +1,3 @@
+This library comes with a basic pre-built frontend that displays details about data tests and their results. The frontend is built using [React](https://reactjs.org/). The frontend is hosted by the server ([[Backend]]) and can be accessed by going to `PANDA_PATROL_URL` in your browser. The frontend is used to view all the existing data tests, setup alerts, silence alerts, and view the results of the tests. The frontend consists of two pages: 
+- [Dashboard (/)](Dashboard): Displays an overview of all the existing data tests.
+- [Patrol Run (/run/:run_id)](Patrol_Page): Displays all additional information of a specific data test run.

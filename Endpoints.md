@@ -98,7 +98,6 @@
     - `patrol_code`: Code of the patrol.
     - `logs`: Logs for the patrol run.
     - `return_value`: Return value of the patrol run.
-    - `duration`: Duration of the patrol run.
     - `exception`: Exception of the patrol run.
 
 **Output**: Confirmation of success.

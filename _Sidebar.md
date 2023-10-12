@@ -9,5 +9,5 @@ Documentation
     * [[Database Models]]
 * [[Frontend]]
     * [Dashboard (/)](Dashboard)
-    * [Patrol Page (/run/:run_id)](Patrol_Page)
+    * [Patrol Run (/run/:run_id)](Patrol_Page)
 * [[Environment Variables]]
