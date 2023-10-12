@@ -1,24 +1,3 @@
-# <img src="panda-patrol.png" alt="Panda Patrol" width="50"/> Panda Patrol
-![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.8-blue.svg) 
-
-**Add dashboards, alerting, and silencing to your data tests with < 10  lines of code.**
-
-**Questions and feedback** 
-
-Email: ivanzhangofficial@gmail.com
-
-Call: https://calendly.com/aivanzhang/chat
-
-<!-- **See [Dagster]()** on how to add panda patrols into your Dagster-based data pipelines.
-
-**See [Airflow]()** on how to add panda patrols into your Airflow-based data pipelines.
-
-**See [DBT]()** on how to add panda patrols into your DBT-based data pipelines. -->
-
-## Overview
-Wrap your existing data tests to automatically generate dashboards, alerting, and silencing. Currently this library does not deal with the orchestration of these data tests. However this may be added in the future depending on demand.
-
-
 ## Quickstart
 ### 1) Installation
 Install the latest version of panda-patrol using pip:
@@ -49,6 +28,8 @@ At a high level, you do the following:
 1. Import `patrol_group` and `@patrol`
 2. Group several data tests with `patrol_group`
 3. Wrap each individual existing data test with `@patrol`
+
+
 ```python
 from panda_patrol.patrols import patrol_group
 ...
