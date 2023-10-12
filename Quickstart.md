@@ -106,4 +106,4 @@ Go to `PANDA_PATROL_URL` to view the results of your data tests. You should see 
 **Run Details**
 ![Log](run.png)
 
-:tada: Congrats! :tada: You have created your first data test dashboard! See the [documentation](https://github.com/aivanzhang/panda_patrol/wiki) for more information on other features like adjustable parameters, alerting, and silencing.
+Congrats! You have created your first data test dashboard! See the [documentation](https://github.com/aivanzhang/panda_patrol/wiki) for more information on other features like adjustable parameters, alerting, and silencing.
