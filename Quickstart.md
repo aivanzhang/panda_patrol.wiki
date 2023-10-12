@@ -1,4 +1,3 @@
-## Quickstart
 ### 1) Installation
 Install the latest version of panda-patrol using pip:
 ```bash
