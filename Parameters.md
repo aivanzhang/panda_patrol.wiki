@@ -26,7 +26,7 @@ Adjustable parameters are parameters that can be modified from the frontend. Thi
 This method stores the value as a string in the database and returns the current value of the parameter as a string. If the parameter already exists, then the value is updated. Otherwise, a new parameter is created. Here is an example of how you would use it for the above example:
 ```diff
 from panda_patrol.patrols import patrol_group
-+ from panda_patrol.parameters.adjustable_parameter import adjustable_parameter
++ from panda_patrol.parameters import adjustable_parameter
 
 with patrol_group("Sales") as patrol:
     @patrol("Weekly Sales Within Range")
@@ -47,7 +47,7 @@ These parameters can then be updated from the frontend in the future.
 Static parameters are parameters that cannot be modified from the frontend. This is useful for parameters that you want to be able to show on the frontend but do not want to be able to modify. To use static parameters, you define it with the `static_parameter` method. The parameters for this method are the same as the `adjustable_parameter` method and returns a string representation of the value. Here is an example of how you would use it for the above example:
 ```diff
 from panda_patrol.patrols import patrol_group
-+ from panda_patrol.parameters.static_parameter import static_parameter
++ from panda_patrol.parameters import static_parameter
 
 with patrol_group("Sales") as patrol:
 
