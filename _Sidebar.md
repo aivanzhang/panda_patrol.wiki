@@ -5,8 +5,8 @@ Documentation
     * [[Patrol Groups and Patrols]]
     * [[Parameters]]
 * [[Backend]]
-    * [[Models]]
     * [[Endpoints]]
+    * [[Models]]
 * [[Frontend]]
     * [Dashboard (/)](Dashboard.md)
     * [Patrol Page (/run/:run_id)](Patrol_Page.md)
