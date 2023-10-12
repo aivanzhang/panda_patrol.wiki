@@ -6,8 +6,8 @@ Documentation
     * [[Parameters]]
 * [[Backend]]
     * [[Endpoints]]
-    * [Database Models](Models.md)
+    * [Database Models](Models)
 * [[Frontend]]
-    * [Dashboard (/)](Dashboard.md)
-    * [Patrol Page (/run/:run_id)](Patrol_Page.md)
+    * [Dashboard (/)](Dashboard)
+    * [Patrol Page (/run/:run_id)](Patrol_Page)
 * [[Environment Variables]]
