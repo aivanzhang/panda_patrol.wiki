@@ -1,7 +1,7 @@
 Documentation
 * [[Home]]
 * [[Quickstart]]
-* [[Patrols]]
+* [[Features]]
     * [[Patrol Groups and Patrols]]
     * [[Parameters]]
 * [[Backend]]
