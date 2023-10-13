@@ -1,5 +1,5 @@
 ### 1) Installation
-Install the latest version of panda-patrol using pip:
+Install the latest version of the Panda Patrol package using pip:
 ```bash
 pip install panda-patrol
 ```
@@ -16,7 +16,7 @@ SMTP_PASS
 PATROL_EMAIL
 ```
 See [`.env.example`](https://github.com/aivanzhang/panda_patrol/blob/main/.env.example) for more information about how to set these environment variables. See [[Environment Variables]] for more information about each environment variable.
-### 3) Start the panda-patrol server. This will spin up a website at `PANDA_PATROL_URL`.
+### 3) Start the Panda Patrol server. This will spin up a server at the specified (via flags) host (defaults to localhost) and port (defaults to 8000) .
 ```bash
 python -m panda_patrol
 ```
@@ -99,7 +99,7 @@ dagster dev -f hello-dagster.py
 ```
 
 ### 6) View the results
-Go to `PANDA_PATROL_URL` to view the results of your data tests. You should see something like this:
+On a browser, you can visit the specified host and port to view the results of your data tests. You should see something like this:
 
 **Dashboard**
 
