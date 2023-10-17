@@ -16,7 +16,8 @@ SMTP_PASS
 PATROL_EMAIL
 ```
 See [`.env.example`](https://github.com/aivanzhang/panda_patrol/blob/main/.env.example) for more information about how to set these environment variables. See [[Environment Variables]] for more information about each environment variable.
-### 3) Start the Panda Patrol server. This will spin up a server at the specified (via flags) host (defaults to localhost) and port (defaults to 8000) .
+### 3) Start the Panda Patrol server. 
+This will spin up a server at the specified (via flags) host (defaults to localhost) and port (defaults to 8000) .
 ```bash
 python -m panda_patrol
 ```
