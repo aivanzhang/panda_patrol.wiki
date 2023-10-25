@@ -20,7 +20,7 @@ This test may have been valid at one point in time. However, if the business has
 Adjustable parameters are parameters that can be modified from the frontend. This allows you to update your data tests without having to go back into the code base. To use adjustable parameters, you define it with the `adjustable_parameter` method. This method takes in the following parameters:
 
 - `parameter_id: str` - The id of the parameter. This should be unique to the patrol.
-- `patrol_id: str` - The id of the patrol that this parameter is associated with. This is the same id (`patrol_id`) that is passed into the data test method.
+- `patrol_id: str` - The id of the patrol that this parameter is associated with. This id (`patrol_id`) is passed into the decorated data test method.
 - `value: Any` - The value of the parameter. This can be any Python object as long as it can be converted to a string.
 
 This method stores the value as a string in the database and returns the current value of the parameter as a string. If the parameter already exists, then the value is updated. Otherwise, a new parameter is created. Here is an example of how you would use it for the above example:
