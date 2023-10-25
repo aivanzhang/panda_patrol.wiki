@@ -16,20 +16,6 @@
 
 ---
 
-### Get an Individual User
-
-**Endpoint**: `/user/{id}`
-
-**Method**: `GET`
-
-**Description**: Fetch details of a specific user based on their ID.
-
-**Input**: 
-- `id`: The user's ID.
-
-**Output**: Details of the specified user or a 404 error if not found.
-
----
 
 ### Add a New User
 
@@ -130,7 +116,7 @@
 
 **Input**: None
 
-**Output**: List of all patrol groups.
+**Output**: List of all patrol groups and the number of successes and failures with respect to the latest patrol runs
 
 ---
 
@@ -191,6 +177,20 @@
 - `patrol_id`: ID of the patrol.
 
 **Output**: Confirmation of success.
+
+---
+
+### Get Summary of All Latest Patrol Runs
+
+**Endpoint**: `/summary`
+
+**Method**: `GET`
+
+**Description**: Fetch a summary of all the latest patrol runs.
+
+**Input**: None
+
+**Output**: Summary details of all the latest patrol runs.
 
 ---
 
@@ -266,6 +266,23 @@
 
 ---
 
+### Reset All Parameters for a Patrol
+
+**Endpoint**: `/reset_parameters`
+
+**Method**: `POST`
+
+**Description**: Set all parameters to inactive for a specific patrol within a patrol group.
+
+**Input**: 
+- `request`: Object containing details to reset parameters.
+    - `patrol_group`: Name of the patrol group.
+    - `patrol`: Name of the patrol.
+
+**Output**: Confirmation of success.
+
+---
+
 ## Settings Management
 
 ### Get Patrol Settings
@@ -318,47 +335,35 @@
 
 ---
 
-### Reset All Parameters for a Patrol
+## Profile Management
 
-**Endpoint**: `/reset_parameters`
-
-**Method**: `POST`
-
-**Description**: Set all parameters to inactive for a specific patrol within a patrol group.
-
-**Input**: 
-- `request`: Object containing details to reset parameters.
-    - `patrol_group`: Name of the patrol group.
-    - `patrol`: Name of the patrol.
-
-**Output**: Confirmation of success.
-
----
-
-### Reset All Patrols in a Group
-
-**Endpoint**: `/reset_patrol_group`
-
-**Method**: `POST`
-
-**Description**: Set all patrols in a group to inactive.
-
-**Input**: 
-- `request`: Object containing details to reset patrols in a group.
-    - `patrol_group`: Name of the patrol group.
-
-**Output**: Confirmation of success.
-
----
-
-### Get Summary of All Latest Patrol Runs
-
-**Endpoint**: `/summary`
+### Get Stored Data Profile
+**Endpoint**: `/profile/{profile_id}`
 
 **Method**: `GET`
 
-**Description**: Fetch a summary of all the latest patrol runs.
+**Description**: Retrieve a stored data profile by its ID.
 
-**Input**: None
+**Input**:
+- `profile_id`: ID of the profile to retrieve.
 
-**Output**: Summary details of all the latest patrol runs.
+**Output**: A data profile object containing details such as patrol group, patrol, report, time, and format. If the profile is not found, a 404 error with a "Profile not found." detail is returned.
+
+---
+
+### Store a Data Profile
+**Endpoint**: `/profile`
+
+**Method**: `POST`
+
+**Description**: Store a new data profile.
+
+**Input**:
+- `request`: Object containing details to store a new data profile.
+    - `patrol_group`: Name of the patrol group.
+    - `patrol`: Name of the patrol.
+    - `report`: Report associated with the patrol.
+    - `time`: Time associated with the patrol report.
+    - `format`: Format of the report.
+
+**Output**: Confirmation of success.
