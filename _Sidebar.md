@@ -12,7 +12,5 @@ Documentation
 * [[Frontend]]
     * [Dashboard (/)](Dashboard)
     * [Patrol Run (/run/:run_id)](Patrol-Run)
+* [[Backend]]
 * [[Environment Variables]]
-    * [[Backend]]
-    * [[Email Alerts]]
-    * [[Slack Alerts]]
