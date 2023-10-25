@@ -4,6 +4,8 @@ Documentation
 * [[Features]]
     * [[Patrol Groups and Patrols]]
     * [[Parameters]]
+    * [[Store Data Profiles]]
+    * [[dbt core integration]]
 * [[Backend]]
     * [[Endpoints]]
     * [[Database Models]]
@@ -11,3 +13,6 @@ Documentation
     * [Dashboard (/)](Dashboard)
     * [Patrol Run (/run/:run_id)](Patrol-Run)
 * [[Environment Variables]]
+    * [[Backend]]
+    * [[Email Alerts]]
+    * [[Slack Alerts]]
