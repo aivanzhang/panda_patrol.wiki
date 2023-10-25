@@ -3,26 +3,13 @@ Install the latest version of the Panda Patrol package using pip:
 ```bash
 pip install panda-patrol
 ```
-### 2) Setup the environment variables
-In an existing or new `.env` file, set the following environment variables:
-```bash
-PANDA_PATROL_URL
-PANDA_PATROL_ENV
-PANDA_DATABASE_URL
-SMTP_SERVER
-SMTP_PORT
-SMTP_USER
-SMTP_PASS
-PATROL_EMAIL
-```
-See [`.env.example`](https://github.com/aivanzhang/panda_patrol/blob/main/.env.example) for more information about how to set these environment variables. See [[Environment Variables]] for more information about each environment variable.
-### 3) Start the Panda Patrol server. 
-This will spin up a server at the specified (via flags) host (defaults to localhost) and port (defaults to 8000) .
+### 2) Start the Panda Patrol server. 
+This will spin up a server at the specified (via flags) host (defaults to localhost) and port (defaults to 8000).
 ```bash
 python -m panda_patrol
 ```
-### 4) Wrap your existing data tests
-Spin up a new data test dashboard by wrapping your existing data tests with `patrol_group` and `patrol`. The following example shows how to wrap a data test in a dagster pipeline. However, you can use whatever Python-based data pipeline.
+### 3) Wrap your existing data tests
+Attach patrols to your existing data tests with `patrol_group` and `patrol`. The following example uses dagster as the data pipeline. However, you can use whatever Python-based data pipeline.
 
 At a high level, you do the following:
 1. Import `patrol_group`
@@ -35,10 +22,12 @@ from panda_patrol.patrols import patrol_group
 ...
 with patrol_group(PATROL_GROUP_NAME) as patrol:
     @patrol(PATROL_NAME)
-    def DATA_TEST_NAME(patrol_id):
+    def DATA_TEST_NAME():
         ...
 ```
-Here is a more detailed example of how to wrap a data test in a dagster pipeline. Before (`hello-dagster.py` from https://docs.dagster.io/getting-started/hello-dagster):
+Here is a more detailed example of how to wrap a data test in a dagster pipeline (`hello-dagster.py` from https://docs.dagster.io/getting-started/hello-dagster). 
+
+Before:
 ```python
 def hackernews_top_stories(context: AssetExecutionContext):
     """Get items based on story ids from the HackerNews items endpoint."""
@@ -80,7 +69,7 @@ def hackernews_top_stories(context: AssetExecutionContext):
     # DATA TEST: Make sure that the item's URL is a valid URL
 +   with patrol_group("Hackernews Items are Valid") as patrol:
 +	@patrol("URLs work")
-+	def urls_work(patrol_id):
++	def urls_work():
 		"""URLs for stories should work."""
 		for item in results:
 			print(item["url"])
@@ -90,16 +79,14 @@ def hackernews_top_stories(context: AssetExecutionContext):
 		return len(results)
     ...
 ```
->❗IMPORTANT\
-> Note that each data test method (i.e. `urls_work`) should have only one parameter `patrol_id`. This parameter will be useful when defining parameters for your data tests in the [[Parameters]].
 
-### 5) Run your data pipeline
-Start your data pipelines as you normally would. Then run the step in the pipeline with the test. Here we use dagster to run the data tests. However, you can use whatever Python-based data pipeline.
+### 4) Run your data pipeline
+Start and run your data pipelines as you normally would. For example, if you are using dagster, you can run the following command:
 ```bash
 dagster dev -f hello-dagster.py
 ```
 
-### 6) View the results
+### 5) View the results
 On a browser, you can visit the specified host and port to view the results of your data tests. You should see something like this:
 
 **Dashboard**
@@ -109,4 +96,4 @@ On a browser, you can visit the specified host and port to view the results of y
 **Run Details**
 ![Log](run.png)
 
-Congrats! You have created your first data test dashboard! See [[Features]] for more information on other features like adjustable parameters, alerting, and silencing.
+Congrats! You have created your first data test dashboard! See [[Features]] for more information on other features like adjustable parameters, alerting, silencing, and saving data profiles.
