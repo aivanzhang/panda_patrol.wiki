@@ -3,12 +3,7 @@ Install the latest version of the Panda Patrol package using pip:
 ```bash
 pip install panda-patrol
 ```
-### 2) Start the Panda Patrol server. 
-This will spin up a server at the specified (via flags) host (defaults to localhost) and port (defaults to 8000).
-```bash
-python -m panda_patrol
-```
-### 3) Wrap your existing data tests
+### 2) Wrap your existing data tests
 Attach patrols to your existing data tests with `patrol_group` and `patrol`. The following example uses dagster as the data pipeline. However, you can use whatever Python-based data pipeline.
 
 At a high level, you do the following:
@@ -80,14 +75,18 @@ def hackernews_top_stories(context: AssetExecutionContext):
     ...
 ```
 
-### 4) Run your data pipeline
+### 3) Run your data pipeline
 Start and run your data pipelines as you normally would. For example, if you are using dagster, you can run the following command:
 ```bash
 dagster dev -f hello-dagster.py
 ```
 
-### 5) View the results
-On a browser, you can visit the specified host and port to view the results of your data tests. You should see something like this:
+### 4) View the results
+In the output of your data pipeline, you should see a link to the Panda Patrol dashboard. Click on the link to view the dashboard. It should look like 
+```bash 
+See your Panda Patrol dashboard here: https://panda-patrol.vercel.app/public/public-xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+```
+You should see something like the following:
 
 **Dashboard**
 
