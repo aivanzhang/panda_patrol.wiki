@@ -6,8 +6,9 @@ Panda Patrol has the following core features:
 1. Automagically create dashboards, alerting, and silencing around data tests in your data pipelines
 2. Stores and tracks data profiles that you generate from data in your pipelines
 3. Automatically generates data tests based off of your data
-4. Monitor each step of your data pipelines
-5. Fully open-source and free to use
+4. Quickly and easily detect anomalies in your data
+5. Monitor each step of your data pipelines
+6. Fully open-source and free to use
 
 The best part? Panda Patrol doesn't require you to uproot your existing data pipeline setup. Simply drop it in and you're good to go. Get started with <ins>**less than 5 lines of code**</ins>. To get started, check out the [[Quickstart]] guide to see how to quickly start using Panda Patrol.
 
