@@ -3,6 +3,7 @@ Documentation
 * [[Quickstart]]
 * [[Features]]
     * [[AI Generated Data Tests]]
+    * [[Anomaly Detection]]
     * [[Patrol Groups and Patrols]]
     * [[Parameters]]
     * [[Monitor Data Pipeline Step]]

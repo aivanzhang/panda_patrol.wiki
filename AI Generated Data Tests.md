@@ -13,7 +13,7 @@ These data tests can be generated anywhere in your code or data pipeline. For ex
 # Import the generate_data_tests method
 from panda_patrol.ai import generate_data_tests
 ...
-# Generate a generate_data_tests call with interesting business context
+# Generate data tests with the columns, a preview of the data, and some useful context
 generate_data_tests(
     columns=["id", "name", "age"],
     data_preview="""
