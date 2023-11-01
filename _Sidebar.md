@@ -5,6 +5,7 @@ Documentation
     * [[AI Generated Data Tests]]
     * [[Patrol Groups and Patrols]]
     * [[Parameters]]
+    * [[Monitor Data Pipeline Step]]
     * [[Store Data Profiles]]
     * [[dbt core integration]]
 * [[Backend]]
