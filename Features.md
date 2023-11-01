@@ -1,4 +1,5 @@
 This section will go over all the features of this library. The current features are:
+- [[AI Generated Data Tests]]: Automatically generate data tests based off of your table headers, sample of your data, and optional context. 
 - [[Patrol Groups and Patrols]]: Patrol groups provide a way to organize related patrols. Patrols are decorators around data tests functions and allow the user to specify additional information related to the data test.
 - [[Parameters]]: Parameters are within data tests to surface parameters onto the frontend. Users can also modify these parameters on the frontend. These updated parameter values are then used in their respective data tests.
 - [[Store Data Profiles]]: Store and track data profiles that are generated on the data in your pipelines. This provides greater context into your data pipelines.
