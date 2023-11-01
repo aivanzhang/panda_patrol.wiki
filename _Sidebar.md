@@ -2,6 +2,7 @@ Documentation
 * [[Home]]
 * [[Quickstart]]
 * [[Features]]
+    * [[AI Generated Data Tests]]
     * [[Patrol Groups and Patrols]]
     * [[Parameters]]
     * [[Store Data Profiles]]
