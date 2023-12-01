@@ -1,6 +1,6 @@
 Documentation
 * [[Home]]
-* [[Quickstart]]
+* [Quickstart](https://www.pandapatrol.io/?section=quickstart)
 * [[Features]]
     * [[AI Generated Data Tests]]
     * [[Anomaly Detection]]
