@@ -6,6 +6,38 @@ The panda_patrol library provides a `basic_data_profile` method that uses [ydata
 - `patrol_group: str` - Name of the patrol group. See [[Patrol Groups and Patrols]] for more information.
 - `patrol: str` - Name of the patrol. See [[Patrol Groups and Patrols]] for more information.
 
+The following example uses Prefect for data pipeline orchestration.
+
+```python
+from ydata_profiling import ProfileReport
+from panda_patrol.profilers import basic_data_profile
+
+@task(retries=3)
+def fetch_data():
+    """
+    Fetch the Titanic dataset using requests.
+    """
+    url = (
+        "https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv"
+    )
+    response = requests.get(url)
+    data = pd.read_csv(StringIO(response.text))
+    basic_data_profile(data, "Titanic Dataset", "Profiling Report")
+
+    return data
+
+@flow(name="Titanic", log_prints=True)
+def run_titanic_analysis():
+    """
+    Fetch and transform the Titanic dataset.
+    """
+    fetch_data()
+
+
+if __name__ == "__main__":
+    run_titanic_analysis.serve(name="run_titanic_analysis")
+
+```
 
 # Storing Data Profiles
 The panda_patrol library provides a `save_report` method that can be used to store data profiles in a database. This method takes the following parameters:
