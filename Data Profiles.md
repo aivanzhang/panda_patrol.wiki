@@ -1,7 +1,7 @@
 Do you know what's going on in your data pipelines? Data tests provide some context into potential issues with the data in your pipelines. Data profiles provide even more context. What if you could profile your data at each step of your data pipeline and track these profiles over time? Well Panda Patrol can do just that. Panda Patrol can store data profiles in a database and provide a dashboard to view these profiles. Thus at any point in time, you can see what your data looked like and quickly debug data issues.
 
 # Basic Data Profile
-The panda_patrol library provides a `basic_data_profile` method that uses [ydata-profiling](https://github.com/ydataai/ydata-profiling) to generate a basic data profile. This method takes the following parameters:
+The panda_patrol library provides a `basic_data_profile` method that uses [ydata-profiling](https://github.com/ydataai/ydata-profiling) to generate and store (see next section) a basic data profile. This method takes the following parameters:
 - `df: pd.DataFrame` - Dataframe to profile.
 - `patrol_group: str` - Name of the patrol group. See [[Patrol Groups and Patrols]] for more information.
 - `patrol: str` - Name of the patrol. See [[Patrol Groups and Patrols]] for more information.
