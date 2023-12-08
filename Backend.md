@@ -6,4 +6,4 @@ The `panda_patrol` command takes in the following arguments:
 - `--host`: Host to run the server on. Defaults to `localhost`.
 - `--port`: Port to deploy the backend and frontend to. Defaults to `8000`.
 
-To read more about the server, see [[Endpoints]].
+To read more about the server, see [[Endpoints]]. This starts running the server locally. To learn set up alerts and connect to the server, see [[Environment Variables]].
